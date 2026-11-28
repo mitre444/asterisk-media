@@ -17,6 +17,7 @@ Fuentes:
 **Supuestos de "nuestra cuenta":** socios totales del sistema (incluye clubes de franquicia) entre clubes totales al 30 sep. 2026; no todos los socios usan un solo club (la Black Card permite ir a cualquiera), así que es un promedio, no un aforo.
 
 ## Interpretaciones ("nuestra lectura" / "our read")
+- (v2) "¿Dónde están?" → "Están en su sofá": respuesta retórica dicha como "nuestra lectura", con la imagen ilustrativa del sofá. No afirma cuántos socios no van.
 - "El gimnasio de $15 funciona porque nunca van todos al mismo tiempo": lectura del canal. **Planet Fitness no publica asistencia ni frecuencia de visitas**; no se dice que "la mayoría no va". Marcada en voz y en pantalla.
 - "Imagina que un lunes llegan todos… no cabrían": escenario hipotético, con etiqueta EJEMPLO ILUSTRATIVO en pantalla.
 - "Le hiciste espacio a alguien": figura retórica del cierre.
