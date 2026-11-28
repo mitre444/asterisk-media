@@ -11,7 +11,7 @@
 | 4 | La Black Card te deja ir a cualquier sucursal / any club | "access to all of our clubs system-wide" | Item 1, "Planet Fitness – Judgement Free" | ✅ |
 | 5 | Cuota anual de $49 | "current standard annual fees of $49; and" | Item 1, "Membership" | ✅ |
 | 6 | (v4, nuestra cuenta) la de $15 sale en unos $19 al mes | ($15 × 12 + $49) ÷ 12 = $19.08 | Cálculo propio con #1 y #5 | ✅ cálculo; supuesto: precio de socio nuevo y cuota estándar, sin impuestos ni promociones |
-| 6b | "Pagas veinticinco" / "$25" (voz y titular del gancho) | El precio es $24.99 (#2); en la voz se dice "veinticinco" y en la etiqueta de la tarjeta sale **$24.99** exacto | — | ⚠️ redondeo de 1 centavo, pendiente del ok de Mitre |
+| 6b | "Pagas veinticinco" / "$25" (voz y titular del gancho) | El precio es $24.99 (#2); en la voz se dice "veinticinco" y en la etiqueta de la tarjeta sale **$24.99** exacto | — | ✅ Mitre aprobó "25" para este episodio (28 nov.); en pantalla $24.99 exacto en la tarjeta |
 | 7 | "En su propio reporte lo admiten: una parte de sus socios no va seguido" | "A portion of our member base does not regularly use our clubs and may be more likely to cancel their memberships." | Item 1A, "Our and our franchisees' clubs may be unable to attract and retain members" | ✅ |
 | — | Contexto (no se dice): 20.8 M socios y 2,896 clubes al 31 dic. 2025 | "approximately 20.8 million members and 2,896 clubs (2,604 franchisee-owned and 292 corporate-owned)" | Item 1, "Our Company" | ✅ |
 
