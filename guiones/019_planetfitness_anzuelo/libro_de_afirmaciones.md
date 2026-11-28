@@ -10,7 +10,8 @@
 | 3 | Dos de cada tres / 66 de cada 100 / 66.5% tienen la Black Card | "Our PF Black Card penetration percentage was 66.5% and 63.9% as of December 31, 2025 and 2024, respectively." | Item 7, "PF Black Card penetration percentage" | ✅ (la métrica es sobre socios con cobro recurrente) |
 | 4 | La Black Card te deja ir a cualquier sucursal / any club | "access to all of our clubs system-wide" | Item 1, "Planet Fitness – Judgement Free" | ✅ |
 | 5 | Cuota anual de $49 | "current standard annual fees of $49; and" | Item 1, "Membership" | ✅ |
-| 6 | (Nuestra cuenta) la Black sale en casi $350 al año ($348.88) | $24.99 × 12 + $49 = $348.88 | Cálculo propio con #2 y #5 | ✅ cálculo; supuesto: precio de socio nuevo y cuota estándar, sin impuestos ni promociones |
+| 6 | (v4, nuestra cuenta) la de $15 sale en unos $19 al mes | ($15 × 12 + $49) ÷ 12 = $19.08 | Cálculo propio con #1 y #5 | ✅ cálculo; supuesto: precio de socio nuevo y cuota estándar, sin impuestos ni promociones |
+| 6b | "Pagas veinticinco" / "$25" (voz y titular del gancho) | El precio es $24.99 (#2); en la voz se dice "veinticinco" y en la etiqueta de la tarjeta sale **$24.99** exacto | — | ⚠️ redondeo de 1 centavo, pendiente del ok de Mitre |
 | 7 | "En su propio reporte lo admiten: una parte de sus socios no va seguido" | "A portion of our member base does not regularly use our clubs and may be more likely to cancel their memberships." | Item 1A, "Our and our franchisees' clubs may be unable to attract and retain members" | ✅ |
 | — | Contexto (no se dice): 20.8 M socios y 2,896 clubes al 31 dic. 2025 | "approximately 20.8 million members and 2,896 clubs (2,604 franchisee-owned and 292 corporate-owned)" | Item 1, "Our Company" | ✅ |
 
