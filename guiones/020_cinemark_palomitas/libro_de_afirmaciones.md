@@ -1,10 +1,11 @@
-# 020 · El asterisco de Cinemark (#6) · Libro de afirmaciones (v1)
+# 020 · El asterisco de Cinemark (#6) · Libro de afirmaciones (v2, 30 nov.)
 
 **F1** · Cinemark Holdings, Inc. / Cinemark USA, Inc., Form 10-K año fiscal 2025 (SEC EDGAR HTML, sin número de página; se cita la sección): https://www.sec.gov/Archives/edgar/data/885975/000119312526056015/cnk-20251231.htm
 
 **Estado de verificación:**
 - ✅ Leídas textuales **hoy, 29 nov. 2026 (~6:50 ET)** en EDGAR HTML por la tarea de investigación (doc 04, reporte del 29 nov.).
-- ⚠️ **Re-verificación de las 8:17 bloqueada:** sec.gov no está permitido para la sesión automática (el permiso de lectura no se contestó). **Antes del render, releer cada cita en EDGAR** (con Mitre presente se puede aprobar el permiso). Si alguna no aparece textual, se quita.
+- ⚠️ **30 nov., 8:20 ET: re-verificación otra vez bloqueada** (la lectura web de sec.gov pide un permiso que no se contesta en la sesión automática). Ninguna cita se pudo releer hoy.
+- ⚠️ **Re-verificación del 29 nov., 8:17, bloqueada:** sec.gov no está permitido para la sesión automática (el permiso de lectura no se contestó). **Antes del render, releer cada cita en EDGAR** (con Mitre presente se puede aprobar el permiso). Si alguna no aparece textual, se quita.
 
 | # | Afirmación (ES / EN) | Cita textual | Sección | Estado |
 |---|---|---|---|---|
