@@ -828,7 +828,7 @@ def v4(fr, t, sc):
     heads = p.get("heads", [])
     act, t_act = None, None
     for h in heads:
-        th = _cue(sc, h.get("cue"), sc.t0 + 0.02)
+        th = _cue(sc, h.get("cue"), sc.t0 + 0.02) + h.get("delay", 0.0)
         if sc.first and h is heads[0]:
             th = -1.0
         if t >= th:
