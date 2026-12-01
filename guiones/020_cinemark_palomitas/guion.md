@@ -1,6 +1,8 @@
 # 020 · El asterisco de Cinemark (#6): ¿boleto o palomitas?
 
-**Estado:** v2 (lun. 30 nov. 2026, tarea "producción: guion"). Retoma la v1 del 29 nov. (sin respuesta de Mitre). **Esperando el sí de Mitre.**
+**Estado:** v3 (mar. 1 dic. 2026, tarea "producción: guion"). La v2 del 30 nov. no tuvo respuesta y no se produjo; Cinemark sigue a la cabeza de la cola (04, 1 dic.). **Esperando el sí de Mitre.**
+**Cambios v2 → v3:** solo pantalla, misma voz y duración: moraleja de ≤6 palabras antes de la pregunta (03 · E5, 5 cuentas, nuevo hoy en 03): ES **"EL NEGOCIO ESTÁ EN LA DULCERÍA."** / EN **"THE MONEY IS IN THE POPCORN."**, marcada "NUESTRA LECTURA". Va en la escena 7, sobre la píldora de respuesta.
+**Re-verificación 1 dic. (8:25 ET): falló por tercer día** (la lectura web de sec.gov devolvió "permiso no contestado a tiempo"; desde la terminal sec.gov está bloqueado). Se mantiene la regla: antes del render se releen las 6 citas en EDGAR con Mitre presente; la que no aparezca textual, sale.
 **Cambios v1 → v2:** el re-gancho anuncia el giro (03 · C4 subió a 🟢 hoy: "que el re-gancho anuncie el giro, no solo «y ahora…»"): ES "Ahora, el giro: las palomitas." / EN "Now the twist: the popcorn." Nada más cambia (mismas cifras, misma duración ±0.5 s).
 **Cifras:** verificadas textuales el 29 nov. (6:50 ET) en SEC EDGAR HTML por la tarea de investigación (doc 04). **La re-verificación de hoy (30 nov., 8:20 ET) volvió a fallar:** la lectura de sec.gov pide un permiso que nadie contesta en la sesión automática. Regla de 01: antes del render se releen las 6 citas en EDGAR con Mitre presente; la que no aparezca textual, se quita. Ver `libro_de_afirmaciones.md`.
 
@@ -37,7 +39,7 @@
 | 4 | 01 · EL BOLETO (13–21 s) | "Casi seis de cada diez dólares del boleto se van en la película y su publicidad. Al cine le quedan unos cuatro cuarenta y dos." | **01 · EL BOLETO** · billete **$10.52** se parte: **−$6.10 PELÍCULA Y PUBLICIDAD (58%)** sale del cuadro → queda **[$4.42]** · tag "NUESTRA CUENTA" |
 | 5 | Re-gancho (21–23 s) | "Ahora, el giro: las palomitas." | **AHORA, EL GIRO: / [PALOMITAS].** |
 | 6 | 02 · LA DULCERÍA (23–30 s) | "Los insumos le cuestan menos de diecinueve centavos por dólar. Le quedan unos seis setenta y tres." | **02 · LA DULCERÍA** · billete **$8.30** se parte: **−$1.57 INSUMOS (18.9%)** → queda **[$6.73]** · tag "NUESTRA CUENTA" |
-| 7 | Respuesta (30–38 s) | "Gastas menos en dulcería… pero le deja más al cine. Antes de sueldos y renta: nuestra cuenta." | lado a lado **BOLETO $4.42 / DULCERÍA $6.73** · píldora **GANA LA DULCERÍA** · tag "ANTES DE SUELDOS Y RENTA" |
+| 7 | Respuesta (30–38 s) | "Gastas menos en dulcería… pero le deja más al cine. Antes de sueldos y renta: nuestra cuenta." | lado a lado **BOLETO $4.42 / DULCERÍA $6.73** · píldora **GANA LA DULCERÍA** · tag "ANTES DE SUELDOS Y RENTA" · al final, moraleja **EL NEGOCIO ESTÁ EN LA [DULCERÍA].** + tag "NUESTRA LECTURA" (v3) |
 | 8 | Cierre + bucle (38–46 s) | "Sé honesto: ¿entras al cine sin comprar palomitas?" | **¿ENTRAS SIN / [PALOMITAS]?** · badge + SEGUIR · último cuadro: vuelve **¿BOLETO O PALOMITAS?** con la caja en **???** |
 | — | Tarjeta de fuentes (1.8 s) | — | Cinemark Holdings, Form 10-K 2025 (SEC), Items 1 y 7 · "Nuestra cuenta" · No patrocinado |
 
@@ -50,14 +52,14 @@
 | 4 | 01 · THE TICKET | "Almost sixty cents of every ticket dollar go to the movie and its advertising. The theater keeps about four forty-two." | **01 · THE TICKET** · $10.52 splits: **−$6.10 FILM & ADS (58%)** → **[$4.42]** · tag "OUR MATH" |
 | 5 | Re-hook | "Now the twist: the popcorn." | **NOW THE TWIST: / [POPCORN].** |
 | 6 | 02 · THE SNACKS | "Snack supplies cost it less than nineteen cents per dollar. It keeps about six seventy-three." | **02 · THE SNACKS** · $8.30 splits: **−$1.57 SUPPLIES (18.9%)** → **[$6.73]** · tag "OUR MATH" |
-| 7 | Answer | "You spend less on snacks… but they leave the theater more. Before wages and rent: our math." | **TICKET $4.42 / SNACKS $6.73** · pill **SNACKS WIN** · tag "BEFORE WAGES & RENT" |
+| 7 | Answer | "You spend less on snacks… but they leave the theater more. Before wages and rent: our math." | **TICKET $4.42 / SNACKS $6.73** · pill **SNACKS WIN** · tag "BEFORE WAGES & RENT" · then moral **THE MONEY IS IN THE [POPCORN].** + tag "OUR READ" (v3) |
 | 8 | Close + loop | "Be honest: can you watch a movie without popcorn?" | **NO POPCORN? / [BE HONEST.]** · badge + FOLLOW · last frame back to **TICKET OR POPCORN?** with **???** |
 | — | Source card | — | Cinemark Holdings 2025 Form 10-K (SEC), Items 1 & 7 · "Our math" · Not sponsored |
 
 ---
 
 ## Plan de escenas
-**Tope (semana lun. 30 nov. – dom. 6 dic.):** 0 de 4 usadas. Esta versión usa **1 imagen nueva** (A, queda en 1 de 4) + 1 del banco. La B es opcional (2 de 4); dentro del tope, no requiere permiso extra, solo tu elección.
+**Tope (semana lun. 30 nov. – dom. 6 dic.):** 0 de 4 usadas (revisado el 1 dic.). Esta versión usa **1 imagen nueva** (A, queda en 1 de 4) + 1 del banco. La B es opcional (2 de 4); dentro del tope, no requiere permiso extra, solo tu elección.
 
 | Escena | Imagen | Encuadre | Encima |
 |---|---|---|---|
