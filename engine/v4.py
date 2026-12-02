@@ -760,6 +760,29 @@ def draw_prop(fr, t, sc, pr):
             fr.paste(_scaled(spr, 0.32 * s * (0.6 + 0.4 * ui)), x + (i - (n - 1) / 2) * gap, y + bob * 0.3,
                      a * min(1, ki / 0.08))
         return
+    if kind == "coins":                                 # cuadrícula de N monedas (= $1); se apagan por etapas
+        n, cols = pr.get("n", 100), pr.get("cols", 10)
+        gap = pr.get("gap", 84) * s
+        cs = coin_spr(int(pr.get("size", 70) * s))
+        dim = Image.new("RGBA", cs.size, (30, 26, 34, 0))
+        dim.putalpha(cs.getchannel("A").point(lambda v: int(v * 0.72)))
+        cd = Image.alpha_composite(cs, dim)
+        lit = float(n)
+        for cue, left in pr.get("stages", []):           # (cue, monedas que quedan encendidas)
+            tc = _cue(sc, cue, 1e9)
+            if t >= tc:
+                lit = lerp(lit, left, ease_out(clamp((t - tc) / pr.get("fade", 0.9))))
+        rows = (n + cols - 1) // cols
+        for i in range(n):
+            r, c = divmod(i, cols)
+            ki = k - i * 0.006
+            if ki <= 0:
+                continue
+            on = (n - 1 - i) < lit                       # se apagan desde arriba; las que quedan, abajo
+            xx = x + (c - (cols - 1) / 2) * gap
+            yy = y + (r - (rows - 1) / 2) * gap
+            fr.paste(cs if on else cd, xx, yy, a * min(1, ki / 0.08))
+        return
     if kind == "card":
         spr = gift_card(pr.get("label", "GIFT CARD"))
         if pr.get("angle"):
