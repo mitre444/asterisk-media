@@ -1,6 +1,7 @@
 # 023 · El asterisco de McDonald's (#9): mismo logo, otro dueño
 
-**Estado:** v1 (dom. 6 dic. 2026, ~8:30 ET, tarea "producción: guion"). **Esperando el sí de Mitre.**
+**Estado:** v1 (dom. 6 dic. 2026, ~8:30 ET, tarea "producción: guion"). **Esperando el sí de Mitre.** Reenviado el lun. 7 dic. (~8:40 ET) para salir hoy 18:00 / 18:15; sin cambios al guion. Metricool 7 dic.: nada programado en EN ni ES.
+**Re-verificación 7 dic.:** ❌ la lectura web de EDGAR volvió a fallar (permiso sin contestar, PROVENANCE_REQUIRED). Las citas siguen respaldadas por la lectura de la tarea de investigación del 6 dic. (~6:50 ET), pero **no se renderiza hasta releer las 6 citas en EDGAR con Mitre presente** (o con el permiso de sec.gov aprobado).
 **Candidato:** el recomendado de 04 (6 dic.). No está en "Empresas usadas" de 05.
 **Calendario:** Metricool sin nada programado hoy (6 dic.) en EN ni ES. **El #022 Monster sigue en borrador** (EN 454687145 / ES 454687175, fecha 4 dic.). Recomendación a Mitre: **hoy sale Monster (solo falta su ok final) y McDonald's mañana**; si prefiere McDonald's hoy, se produce con su sí.
 **Cifras:** verificadas textuales HOY (6 dic., ~6:50 ET) en SEC EDGAR HTML por la tarea de investigación (citas en 04 y en `libro_de_afirmaciones.md`). **La re-lectura independiente de esta sesión falló** (la lectura web pidió un permiso que nadie contestó a las 8:2x y la terminal no llega a sec.gov). La sesión que produzca debe releer las 5 citas en EDGAR antes del render (con Mitre presente el permiso se puede aprobar).

@@ -3,6 +3,7 @@
 **F1** · McDonald's Corporation, Form 10-K, año fiscal 2025. SEC EDGAR HTML: https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm
 
 **Estado de verificación:** ✅ citas textuales leídas **hoy, 6 dic. 2026 (~6:50 ET)** en EDGAR HTML por la tarea de investigación (doc 04, 6 dic.; lecturas previas 30 nov. y 1 dic.). ⚠️ **La re-lectura independiente de la tarea de guion (~8:25 ET) no se pudo hacer**: la lectura web pidió un permiso que nadie contestó y la terminal no llega a sec.gov. **Antes del render, la sesión que produzca relee las 5 citas en EDGAR** (si alguna no aparece textual, esa línea sale del guion).
+⚠️ **7 dic. (~8:40 ET):** segundo intento de re-lectura desde la tarea de guion, mismo fallo (la lectura web de sec.gov pide un permiso que nadie contesta; PROVENANCE_REQUIRED). Pendiente igual: releer antes del render.
 
 | # | Afirmación en el video | Cita textual (F1) | Sección |
 |---|---|---|---|
