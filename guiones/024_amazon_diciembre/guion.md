@@ -1,5 +1,7 @@
 # 024 · El asterisco de Amazon (#10): caja llena, no toda suya (el asterisco de diciembre)
 
+**Actualización mié. 9 dic. 2026 (~8:30 ET, tarea "producción: guion"):** no se escribió guion nuevo. Metricool 9 dic.: nada en EN ni ES. No hay reporte de investigación del 9 dic. en 04 (el último es del 8). El #024 y el #023 siguen sin sí; escribir un tercero solo alargaría la cola. Re-lectura en EDGAR: **falló por cuarto día** (PROVENANCE_REQUIRED, el permiso de lectura web de sec.gov sigue sin contestar). Guion sin cambios; se le reenvió a Mitre.
+
 **Estado:** v1 (mar. 8 dic. 2026, ~8:35 ET, tarea "producción: guion"). **Esperando el sí de Mitre.** Metricool 8 dic.: nada programado en EN ni ES.
 **Candidato:** el recomendado de 04 (8 dic.): "Amazon de diciembre, justo después de McDonald's" (A14 subió a 🟢 hoy y la ventana se cierra en ~2 semanas). Amazon se usó en el #002 (16 nov., otro ángulo, antes del formato actual): se repite con razón. **El #023 McDonald's sigue listo en cola** (guion del 6 dic., sin sí en 2 días): Mitre elige cuál sale hoy; el otro queda para mañana.
 **Número de serie:** "#10" si McDonald's (#9) sale antes; si Amazon sale primero, Amazon es #9 y McDonald's #10 (producción lo ajusta).
