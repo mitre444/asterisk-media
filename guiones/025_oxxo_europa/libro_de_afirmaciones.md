@@ -2,7 +2,9 @@
 
 **F1** · Fomento Económico Mexicano, S.A.B. de C.V. (FEMSA), Form 20-F, año fiscal 2025. SEC EDGAR HTML: https://sec.gov/Archives/edgar/data/1061736/000162828026027231/fmx-20251231.htm
 
-**Estado de verificación:** ✅ leídas **hoy, 10 dic. 2026 (~6:50 ET)** en EDGAR HTML por la tarea de investigación (doc 04, 10 dic.; copia del lector guardada el 25 abr. 2026). ❌ **La re-lectura independiente de la tarea de guion (~8:30 ET) falló**: lectura web de sec.gov con PROVENANCE_REQUIRED (permiso sin contestar en sesión automática). **Quinto día seguido.** Antes del render, la sesión que produzca relee las citas 1–6; si alguna no aparece textual, esa línea sale del guion.
+**Re-verificación 11 dic. 2026 (~18:45 ET, chat de control):** ✅ citas 1, 2, 3, 5 y 6 releídas textuales en EDGAR HTML (Item 4 › Proximity Americas › Store Locations; Proximity Europe › Overview y Store Formats › Retail). La 6 sigue con ", with an extensive offering of fresh food and regional products." La 5 es una frase más larga que empieza "Valora, a Swiss retail and food-service company that operates…". Item 5 (2,755 points of sale) confirmado en Item 5 › Overview of Events.
+
+**Estado de verificación (10 dic.):** ✅ leídas **hoy, 10 dic. 2026 (~6:50 ET)** en EDGAR HTML por la tarea de investigación (doc 04, 10 dic.; copia del lector guardada el 25 abr. 2026). ❌ **La re-lectura independiente de la tarea de guion (~8:30 ET) falló**: lectura web de sec.gov con PROVENANCE_REQUIRED (permiso sin contestar en sesión automática). **Quinto día seguido.** Antes del render, la sesión que produzca relee las citas 1–6; si alguna no aparece textual, esa línea sale del guion.
 
 | # | Afirmación en el video | Cita textual (F1) | Sección |
 |---|---|---|---|
